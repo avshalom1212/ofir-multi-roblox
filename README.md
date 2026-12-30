@@ -8,7 +8,7 @@ A small Windows app that lets you run several Roblox clients at once, each on a 
 
 Get [Ofir-Multi-Roblox.exe](https://github.com/avshalom1212/ofir-multi-roblox/releases/latest/download/Ofir-Multi-Roblox.exe) and open it. It needs 64-bit Windows and nothing else.
 
-Windows may warn about an unknown publisher because the app isn't signed. GitHub builds each download from the code here, and every [release](https://github.com/avshalom1212/ofir-multi-roblox/releases) lists a SHA-256 checksum.
+Windows may warn about an unknown publisher because the app isn't signed. You can also build it yourself with the steps below.
 
 ## How it works
 
